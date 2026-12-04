@@ -19,9 +19,6 @@ padding-block-end: 3rem;
 color: white;
 block-size: 80%;
 }
-main{
-
-}
 body{
   display: grid;
   grid-template-rows: auto 1fr auto;
@@ -96,7 +93,15 @@ place-self: center;
     place-content: flex-end;
     margin-block: 1em;
   }
-  
+.q1{
+  background-color:rgb(76, 76, 202);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding-block: 0.5rem;
+  padding-inline: 0.6rem;
+  font: bold 1em normal;
+}  
   .flex-1{
     inline-size: 100%;
     place-content: center;

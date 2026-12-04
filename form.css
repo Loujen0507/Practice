@@ -169,6 +169,7 @@ border-bottom-right-radius: 2rem;
   display: flex;
   place-items: center;
   place-content: center;
+  padding: 1rem;
   text-shadow: 0px 0px 7px rgb(248, 10, 10);
 }
 .kt{
@@ -178,6 +179,13 @@ border-bottom-right-radius: 2rem;
 /*L*/
 .link-sites:hover{
   color: rgb(238, 233, 233);
+}
+.link{
+  text-decoration: none;
+  color: rgb(235, 232, 232);
+}
+.link:hover{
+  color:blue;
 }
 .link-sites{
   text-decoration: none;
