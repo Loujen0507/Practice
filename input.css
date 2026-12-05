@@ -101,7 +101,13 @@ place-self: center;
   padding-block: 0.5rem;
   padding-inline: 0.6rem;
   font: bold 1em normal;
+  transition: all 0.3s ease;
 }  
+.q1:hover{
+  background-color: rgb(23, 23, 190);
+  transform: scale(1.1);
+  color: rgb(24, 23, 23);
+}
   .flex-1{
     inline-size: 100%;
     place-content: center;
