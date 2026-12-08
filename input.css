@@ -120,7 +120,7 @@ font-size: 2rem;
   }
   body{
     /*background: url('images/images.jpg'), linear-gradient(black, red);*/
-    background-color: rgb(3, 14, 0);
+    background: linear-gradient(to left, rgb(2, 2, 2), rgb(13, 57, 2));
     min-block-size: 100vh;
     background-size: contain;
   }
@@ -131,7 +131,7 @@ font-size: 2rem;
 .log{
   text-decoration: none;
   padding-inline-start: 0.5em;
-  color: rgb(0, 0, 255);
+  color: rgb(14, 81, 205);
 }
 .log:hover{
   color: rgb(255, 0, 0);
@@ -139,7 +139,11 @@ font-size: 2rem;
 log:visited{
   color: rgb(128, 0, 128);
 }
-
+.span2{
+  color: black;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
 /*Back to start(delete all the properties)*/
 .flex{
   display: grid;
