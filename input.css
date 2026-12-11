@@ -120,7 +120,7 @@ font-size: 2rem;
   }
   body{
     /*background: url('images/images.jpg'), linear-gradient(black, red);*/
-    background: linear-gradient(to left, rgb(2, 2, 2), rgb(13, 57, 2));
+    background: linear-gradient(to left, rgb(2, 2, 2), rgb(13, 57, 2), rgb(5, 18, 3));
     min-block-size: 100vh;
     background-size: contain;
   }
@@ -162,6 +162,9 @@ log:visited{
     place-self: center;
   border: 1px solid;
     block-size: 85%;
-  background: linear-gradient( rgba(243, 237, 242, 0.144), rgb(208, 208, 202), rgb(217, 223, 217));
+  background: linear-gradient( rgba(243, 237, 242, 0.144), rgb(208, 208, 202), rgb(10, 15, 10));
+    inline-size: 70%;
+  box-shadow: 1px 1px 5px rgb(0, 0, 0);
+    border-radius: 1rem;
     inline-size: 70%;
   }
