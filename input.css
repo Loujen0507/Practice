@@ -4,10 +4,10 @@
 .account{
   font: bold xx-large normal;
   place-self: center;
-  color: rgb(188, 235, 16);
+  color: rgb(16, 16, 16);
 }
 .rl{
-  background: linear-gradient(darkgreen,black, darkgreen);
+  background-color: rgb(163, 173, 143);
 border: 2px solid black;
 border-radius: 1em;
 inline-size: 60%;
@@ -76,7 +76,7 @@ body{
 .ll{
 margin-inline: 1rem;
 place-self: center;
-color: rgb(142, 133, 133);
+color: rgb(7, 5, 5);
 font-size: 2rem;
 }
 .mafle{
@@ -120,7 +120,7 @@ font-size: 2rem;
   }
   body{
     /*background: url('images/images.jpg'), linear-gradient(black, red);*/
-    background-color: rgb(22, 21, 21);
+    background-color: rgb(231, 228, 192);
     min-block-size: 100vh;
     background-size: contain;
   }
@@ -157,15 +157,10 @@ log:visited{
   /*make them all light, enough light*/
     text-indent: 1rem;
     font-size: xx-large;
-    padding: 1em;
+    padding-inline: 1em;
     display: flex;
+    text-align: justify;
     place-items: center;
     place-self: center;
-  border: 1px solid;
-    block-size: 85%;
-  background-color: gray;
-    inline-size: 70%;
-  box-shadow: 1px 1px 5px rgb(0, 0, 0);
-    border-radius: 1rem;
-    inline-size: 70%;
+  inline-size: 75%;
   }
