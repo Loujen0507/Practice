@@ -95,7 +95,6 @@ font-size: 2rem;
   .ops{
     display: flex;
     place-content: flex-end;
-    border: 1px solid;
     margin-block-start: none;
   }
 .q1{
