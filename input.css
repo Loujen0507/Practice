@@ -128,7 +128,11 @@ font-size: 2rem;
   }
 .logIn{
   text-align: center;
-  padding-block: 1px;
+  display: flex;
+  place-content: center;
+  place-items: center;
+  margin-block-start: 1rem;
+  border: 1px solid black;
   color: rgb(0, 0, 0);
   }
 .log{
@@ -153,7 +157,7 @@ log:visited{
   display: grid;
   grid-template-columns: repeat(2,1fr);
   block-size: 90%;
-  margin-block-start:2rem;
+  margin-block-start: 1rem;
 }
 
 .kt{
@@ -167,4 +171,5 @@ log:visited{
     place-items: center;
     place-self: center;
   inline-size: 75%;
+
   }
